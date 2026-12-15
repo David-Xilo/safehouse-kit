@@ -1,3 +1,5 @@
+> **Moved:** `safehouse-kit` is archived. The shared core and contract now live at [David-Xilo/safelab](https://github.com/David-Xilo/safelab) under [`core/`](https://github.com/David-Xilo/safelab/tree/main/core) (tag `core/v0.24.0`).
+
 # safehouse-kit
 
 The shared kit of safehouse, a set of small programs that watch one Linux machine: sensors
